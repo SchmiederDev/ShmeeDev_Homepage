@@ -271,7 +271,7 @@ Arguments are given in quotes, comma-separated. Options are:
 
 Standard image
 ```
-{% image "src/pages/student-projects/office-rush/images/01_IMG_GP_Office_Rush_95_Title_Screen.png", "Title screen of project shows an empty lila-blue cubicle office", "my-class" %}
+{% image "src/pages/professional-projects/office-rush/images/01_IMG_GP_Office_Rush_95_Title_Screen.png", "Title screen of project shows an empty lila-blue cubicle office", "my-class" %}
 ```
 
 Hero image, used on the project pages
