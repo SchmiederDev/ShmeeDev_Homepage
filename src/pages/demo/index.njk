@@ -1,0 +1,132 @@
+---
+layout: base
+title: Demo page
+permalink: "demo/"
+draft: true
+---
+
+<h1>Demo page</h1>
+<h2>TLOU 2 Hillcrest Reconstruction</h2>
+
+<div class="prose flow">
+  <p>
+    Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore.
+  </p>
+</div>
+
+<div class="flow flow-80 breakout split-img">
+  <h2>handle reveal with button</h2>
+  <div class="reveal-button">
+    <figure class="split-figure">
+      <div class="split-img-pair">
+        <div class="split-img-after">
+          {% image "./src/pages/demo/1_2_Hillcrest_Gallery_Orig.png", "Blockout version", "splitimg" %}
+        </div>
+        <div class="split-img-before">
+          {% image "./src/pages/demo/1_1_Hillcrest_Gallery_Orig.png", "Original scene", "splitimg" %}
+        </div>
+        <div class="split-knob">
+          <div class="split-knob-rail"></div>
+          <button class="split-knob-handle"
+            role="slider"
+            aria-valuemin="0"
+            aria-valuenow="30"
+            aria-valuemax="100"
+          >
+            <div class="visuallyhidden">Drag to reveal other image</div>
+          </button>
+        </div>
+      </div>
+      <figcaption>Before / after of Original scene and Recreated blockout from Last of Us 2</figcaption>
+    </figure>
+  </div>
+</div>
+
+<div class="flow flow-80 breakout">
+  <h2>handle reveal with range</h2>
+  <div class="reveal">
+    <figure class="reveal-figure">
+      <div class="reveal-img-holder">
+        {% image "./src/pages/demo/1_2_Hillcrest_Gallery_Orig.png", "Blockout version", "reveal-img" %}
+        <input type="range" name="reveal" id="reveal" min="0" max="100" value="30" class="reveal-handle">
+      </div>
+      <figcaption>Before / after of Original scene and Recreated blockout from Last of Us 2</figcaption>
+    </figure>
+  </div>
+</div>
+
+<div class="flow flow-80 breakout">
+  <h2>scroll reveal</h2>
+  <div class="scroller">
+    <figure class="figure-beside">
+      {% image "./src/pages/demo/1_2_Hillcrest_Gallery_Orig.png", "Blockout version", "gallery__img" %}
+      <figcaption>Recreated blockout</figcaption>
+    </figure>
+    <figure class="figure-beside">
+      {% image "./src/pages/demo/1_1_Hillcrest_Gallery_Orig.png", "Original scene", "gallery__img fade-up" %}
+      <figcaption>Original scene from Last of Us 2</figcaption>
+    </figure>
+  </div>
+</div>
+
+<script>
+  document.addEventListener( 'DOMContentLoaded', function() {
+    const revealContainer = document.querySelectorAll('.reveal-img-holder');
+    revealContainer.forEach(container => {
+      const clippedImg = container.querySelector('img');
+      const handle = container.querySelector('input');
+      let handleValue = handle.value;
+
+      const handleInputChange = (ev) => {
+        clippedImg.style.clipPath = `inset(0% 0% 0% ${ev.target.value}%)`;
+      };
+      handle.addEventListener('input', handleInputChange);
+
+    });
+
+
+
+    const revealButtonContainer = document.querySelectorAll('.split-img-pair');
+    revealButtonContainer.forEach(container => {
+      const clippedImg = container.querySelector('.split-img-after');
+      const buttonHandle = container.querySelector('.split-knob-handle');
+      let buttonHandleValue = parseInt(buttonHandle.getAttribute('aria-valuenow'));
+      // thanks https://codepen.io/avathiery/pen/yyVqNgb
+      let isDragging = false;
+
+      function setPos(clientX) {
+        const rect = clippedImg.getBoundingClientRect();
+        let x = clientX - rect.left;
+        x = Math.max(0, Math.min(rect.width, x));
+        const pct = (x / rect.width) * 100;
+        clippedImg.closest('.split-img-pair').style.setProperty('--pos', `${pct}%`);
+        buttonHandle.setAttribute('aria-valuenow', `${pct.toFixed(1)}`);
+      }
+
+      // Pointer events handle both mouse and touch
+      function onPointerDown(e) {
+        isDragging = true;
+        clippedImg.style.cursor = 'grabbing';
+        setPos(e.clientX);
+        e.preventDefault();
+      }
+
+      function onPointerMove(e) {
+        if (!isDragging) return;
+        setPos(e.clientX);
+      }
+
+      function onPointerUp() {
+        isDragging = false;
+        clippedImg.style.cursor = 'ew-resize';
+      }
+      buttonHandle.addEventListener('pointerdown', onPointerDown);
+
+      window.addEventListener('pointermove', onPointerMove);
+      window.addEventListener('pointerup', onPointerUp);
+      window.addEventListener('pointercancel', onPointerUp);
+    });
+
+
+  });
+</script>
