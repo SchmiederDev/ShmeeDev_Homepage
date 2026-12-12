@@ -3,6 +3,7 @@ import Image from '@11ty/eleventy-img';
 export const imageShortcode = (eleventyConfig) => {
   eleventyConfig.addShortcode("image", async function (src, alt, customClass) {
     let metadata = await Image(src, {
+      transformOnRequest: process.env.ELEVENTY_ENV === "dev",
       // dryRun: true,
       widths: [600, 1200, "auto"],
       formats: ['webp', 'png'],
@@ -29,6 +30,7 @@ export const imageShortcode = (eleventyConfig) => {
 
   eleventyConfig.addShortcode("heroimage", async function (src, alt, customClass) {
     let metadata = await Image(src, {
+      transformOnRequest: process.env.ELEVENTY_ENV === "dev",
       // dryRun: true,
       widths: [600, 1200, 2000],
       formats: ['webp', 'png'],
@@ -55,6 +57,7 @@ export const imageShortcode = (eleventyConfig) => {
 
   eleventyConfig.addShortcode("cardthumbnail", async function (src, alt, customClass) {
     let metadata = await Image(src, {
+      transformOnRequest: process.env.ELEVENTY_ENV === "dev",
       // dryRun: true,
       widths: [600, 1200],
       formats: ['webp', 'png'],
