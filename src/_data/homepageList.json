@@ -1,5 +1,13 @@
 [
   {
+    "title": "The Last of Us 2 - Hillcrest Reconstruction",
+    "url": "personal-projects/tlou-2-hillcrest-reconstruction",
+    "heroImage": {
+      "src": "src/pages/personal-projects/hillcrest-reconstruction/1_2_Hillcrest_Gallery_Orig.png",
+      "alt": ""
+    }
+  },
+  {
     "title": "Tomb Diver",
     "url": "professional-projects/tomb-diver",
     "heroImage": {
