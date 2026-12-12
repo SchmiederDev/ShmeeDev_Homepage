@@ -4,6 +4,12 @@ import { imageShortcode } from "./src/_11ty/imageShortcode.js";
 import { eleventyImageOnRequestDuringServePlugin } from "@11ty/eleventy-img";
 
 export default function (eleventyConfig) {
+  eleventyConfig.addPreprocessor("drafts", "*", (data, content) => {
+    if(data.draft && process.env.ELEVENTY_ENV === "prod") {
+      return false;
+    }
+  });
+
   eleventyConfig.addPlugin(eleventyImageTransformPlugin);
   eleventyConfig.addPlugin(eleventyImageOnRequestDuringServePlugin);
   eleventyConfig.addPlugin(eleventyNavigationPlugin);
