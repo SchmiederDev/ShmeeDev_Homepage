@@ -1,0 +1,69 @@
+{
+  "heroImage": {
+    "src": "src/pages/personal-projects/hillcrest-reconstruction/1_2_Hillcrest_Gallery_Orig.png",
+    "alt": ""
+  },
+  "onepagerdoc": {
+    "src": "",
+    "alt": "",
+    "lightbox": ""
+  },
+  "beforeafter": [
+    [
+      {
+        "src": "src/pages/personal-projects/ballad-of-balan/images/01_IMG_GP_Ballad_of_Balan_Level_Start.png",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/ballad-of-balan/images/02_IMG_GP_Ballad_of_Balan_Dead_wizard.png",
+        "alt": ""
+      }
+    ],
+    [
+      {
+        "src": "src/pages/personal-projects/ballad-of-balan/images/03_IMG_GP_Ballad_of_Balan_Crab.png",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/ballad-of-balan/images/04_IMG_GP_Ballad_of_Balan_EnergyOrb.png",
+        "alt": ""
+      }
+    ],
+    [
+      {
+        "src": "src/pages/personal-projects/ballad-of-balan/images/05_IMG_GP_Ballad_of_Balan_Color_Puzzle.png",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/ballad-of-balan/images/06_IMG_GP_Ballad_of_Balan_IceGolems.png",
+        "alt": ""
+      }
+    ]
+  ],
+  "gallery": [
+    {
+      "src": "src/pages/personal-projects/ballad-of-balan/images/01_IMG_GP_Ballad_of_Balan_Level_Start.png",
+      "alt": ""
+    },
+    {
+      "src": "src/pages/personal-projects/ballad-of-balan/images/02_IMG_GP_Ballad_of_Balan_Dead_wizard.png",
+      "alt": ""
+    },
+    {
+      "src": "src/pages/personal-projects/ballad-of-balan/images/03_IMG_GP_Ballad_of_Balan_Crab.png",
+      "alt": ""
+    },
+    {
+      "src": "src/pages/personal-projects/ballad-of-balan/images/04_IMG_GP_Ballad_of_Balan_EnergyOrb.png",
+      "alt": ""
+    },
+    {
+      "src": "src/pages/personal-projects/ballad-of-balan/images/05_IMG_GP_Ballad_of_Balan_Color_Puzzle.png",
+      "alt": ""
+    },
+    {
+      "src": "src/pages/personal-projects/ballad-of-balan/images/06_IMG_GP_Ballad_of_Balan_IceGolems.png",
+      "alt": ""
+    }
+  ]
+}

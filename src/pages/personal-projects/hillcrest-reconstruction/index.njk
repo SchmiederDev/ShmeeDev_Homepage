@@ -1,0 +1,145 @@
+---
+layout: base
+title: TLOU 2 Hillcrest Reconstruction
+tags: personal
+permalink: "personal-projects/{{ title | slugify }}/"
+heroImage:
+  src: "src/pages/personal-projects/hillcrest-reconstruction/1_2_Hillcrest_Gallery_Orig.png"
+  alt: ""
+eleventyNavigation:
+  key: personalproject
+  title: {{ page.title }}
+  parent: personal
+  order: 1
+---
+
+<div class="hero full-width">
+  {% heroimage hillcrestImages.heroImage.src, "", "full-width hero__img" %}
+  <div class="hero__content">
+    <h1>The Last of Us 2 - Hillcrest Reconstruction</h1>
+  </div>
+</div>
+
+<h2>handle reveal with button</h2>
+<div class="flow flow-80 breakout split-img">
+  <div class="split-img-pair">
+    <div class="split-img-after">
+      {% image "./src/pages/demo/1_2_Hillcrest_Gallery_Orig.png", "Blockout version", "split-img" %}
+    </div>
+    <div class="split-img-before">
+      {% image "./src/pages/demo/1_1_Hillcrest_Gallery_Orig.png", "Original scene", "split-img" %}
+    </div>
+    <div class="split-knob">
+      <div class="split-knob-rail"></div>
+      <button class="split-knob-handle"
+        role="slider"
+        aria-valuemin="0"
+        aria-valuenow="30"
+        aria-valuemax="100"
+      >
+        <div class="visuallyhidden">Drag to reveal other image</div>
+      </button>
+    </div>
+  </div>
+</div>
+
+<h2>gallery</h2>
+<div class="breakout flow flow-80 split-img">
+  <div id="splide-skillGallery-ballan_gameplay" class="splide" role="group" aria-label="Image gallery">
+    <div class="splide__track">
+      <ul class="splide__list">
+        {% for pair in hillcrestImages.beforeafter %}
+        <li class="splide__slide">
+          <div class="split-img-pair">
+            {% for item in pair %}
+              {% if loop.first %}
+              <div class="split-img-after">
+                {% image item.src, item.alt, "split-img" %}
+              </div>
+              {% endif %}
+              {% if loop.last %}
+              <div class="split-img-before">
+                {% image item.src, item.alt, "split-img" %}
+              </div>
+              {% endif %}
+            {% endfor %}
+            <div class="split-knob">
+              <div class="split-knob-rail"></div>
+              <button class="split-knob-handle"
+                role="slider"
+                aria-valuemin="0"
+                aria-valuenow="30"
+                aria-valuemax="100"
+              >
+                <div class="visuallyhidden">Drag to reveal other image</div>
+              </button>
+            </div>
+          </div>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+<script>
+  document.addEventListener( 'DOMContentLoaded', function() {
+    const galleries = document.querySelectorAll('.splide');
+    galleries.forEach(slide => {
+      let splide = new Splide(`#${slide.id}`, {
+        type  : 'fade',
+        rewind: true,
+        padding: '3rem',
+        gap:'2rem',
+        lazyLoad: 'nearby',
+      });
+      splide.mount();
+    });
+
+    const revealButtonContainer = document.querySelectorAll('.split-img-pair');
+    revealButtonContainer.forEach(container => {
+      const clippedImg = container.querySelector('.split-img-after');
+      const buttonHandle = container.querySelector('.split-knob-handle');
+      let buttonHandleValue = parseInt(buttonHandle.getAttribute('aria-valuenow'));
+      // thanks https://codepen.io/avathiery/pen/yyVqNgb
+      let isDragging = false;
+
+      function setPos(clientX) {
+        const rect = clippedImg.getBoundingClientRect();
+        let x = clientX - rect.left;
+        x = Math.max(0, Math.min(rect.width, x));
+        const pct = (x / rect.width) * 100;
+        clippedImg.closest('.split-img-pair').style.setProperty('--pos', `${pct}%`);
+        buttonHandle.setAttribute('aria-valuenow', `${pct.toFixed(1)}`);
+      }
+
+      // Pointer events handle both mouse and touch
+      function onPointerDown(e) {
+        isDragging = true;
+        // clippedImg.style.cursor = 'grabbing';
+        setPos(e.clientX);
+        e.preventDefault();
+      }
+
+      function onPointerMove(e) {
+        if (!isDragging) return;
+        setPos(e.clientX);
+      }
+
+      function onPointerUp() {
+        isDragging = false;
+        // clippedImg.style.cursor = 'ew-resize';
+      }
+      buttonHandle.addEventListener('pointerdown', onPointerDown);
+
+      window.addEventListener('pointermove', onPointerMove);
+      window.addEventListener('pointerup', onPointerUp);
+      window.addEventListener('pointercancel', onPointerUp);
+    });
+
+
+  });
+</script>
+
+<script defer src="/assets/vendor/splide-4.1.3/dist/js/splide.min.js"></script>
