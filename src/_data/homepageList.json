@@ -1,6 +1,8 @@
 [
   {
-    "title": "The Last of Us 2 - Hillcrest Reconstruction",
+    "title": "The Last of Us 2",
+    "byline": "Level reconstruction of the Hillcrest scene",
+    "genre": "Action / Adventure",
     "url": "personal-projects/tlou-2-hillcrest-reconstruction",
     "heroImage": {
       "src": "src/pages/personal-projects/hillcrest-reconstruction/1_2_Hillcrest_Gallery_Orig.png",
@@ -9,6 +11,7 @@
   },
   {
     "title": "Tomb Diver",
+    "byline": "Level design, inspired by the Tomb Raider Survivor Trilogy",
     "url": "professional-projects/tomb-diver",
     "heroImage": {
       "src": "src/pages/professional-projects/tomb-diver/images/Tomb_Diver_00_IMG_HeroBanner.png",
@@ -17,6 +20,7 @@
   },
   {
     "title": "Office Rush '95",
+    "byline": "Lead game design, level design",
     "url": "professional-projects/office-rush-95/",
     "heroImage": {
       "src": "src/pages/professional-projects/office-rush/images/00_IMG_Hero_Banner_Office_Rush.png",
