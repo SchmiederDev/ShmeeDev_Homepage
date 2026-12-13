@@ -86,7 +86,6 @@
     @include hover-slide-focus;
     text-decoration: none;
     font-weight: 600;
-    // font-size: var(--font-size-1);
   }
   [aria-current] {
     color: var(--color-copy-text);
@@ -94,7 +93,7 @@
 }
 
 /*
-css for main nav desktop
+css for main nav mobile
 */
 @media (max-width: $breakpoint-max-header-desktop) {
   .main-nav__mobile-toggle {display: block;}
@@ -114,12 +113,12 @@ css for main nav desktop
     position: relative;
     &__wrapper {
       position: absolute;
-      top: 60px;
+      top: 50px;
       right: 0;
       z-index: 1;
       flex-direction: column;
       width: max-content;
-      padding: $gap-2;
+      padding: $gap-1-5;
       background-color: var(--color-copy-bg);
       background-image: linear-gradient(to top, var(--color-gray), rgba(255, 255, 255, 0.05));
     }
@@ -137,12 +136,21 @@ css for main nav desktop
       }
 
       .main-nav__sub-list {
+        margin-top: 0.25rem;
         margin-left: 2ch;
+
+        li ~ li {
+          margin-top: 0.25rem;
+        }
       }
     }
   }
 }
 
+
+/*
+css for main nav desktop
+*/
 @media (min-width: $breakpoint-min-header-desktop) {
   .main-nav__mobile-toggle {display: none;}
   button.main-nav__link[aria-expanded=false] {
@@ -190,7 +198,6 @@ css for main nav desktop
   line-height: 1;
   border: 2px solid var(--color-accent);
   padding: 8px 16px;
-  border-radius: $border-radius-025;
 
   &:hover,
   &:focus-visible {

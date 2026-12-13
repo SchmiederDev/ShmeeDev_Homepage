@@ -52,6 +52,10 @@ Main Nav handling
 */
 
 const handleMenuLinkClick = (ev) => {
+  const prevOpen = document.querySelector('.main-nav [aria-expanded="true"]');
+  if (prevOpen && prevOpen !== ev.target) {
+    prevOpen.setAttribute('aria-expanded', 'false');
+  }
   toggleAriaExpanded(ev.target);
 };
 
