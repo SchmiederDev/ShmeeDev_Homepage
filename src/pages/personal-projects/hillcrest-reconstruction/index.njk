@@ -17,6 +17,29 @@ eleventyNavigation:
   </div>
 </div>
 
+{# in browser console
+document.querySelectorAll('h2').forEach(h2 => console.log(`<li><a href="${h2.id}">${h2.textContent}</a></li>`))
+ #}
+<h2>On this page</h2>
+<div class="flow prose">
+  <nav aria-labelledby="on-this-page">
+    <ul>
+      <li><a href="before-after-comparisons">Before / after comparisons</a></li>
+      <li><a href="about-the-project">About the Project</a></li>
+      <li><a href="why-hillcrest">Why Hillcrest?</a></li>
+      <li><a href="layout-and-characteristics-of-the-level">Layout and Characteristics of the Level</a></li>
+      <li><a href="reconstruction-approach">Reconstruction Approach</a></li>
+      <li><a href="metrics-and-layout-reconstruction">Metrics & Layout Reconstruction</a></li>
+      <li><a href="reconstructing-the-level-in-unreal">Reconstructing the Level in Unreal</a></li>
+      <li><a href="blockout-process">Blockout Process</a></li>
+      <li><a href="lets-talk">Let's talk!</a></li>
+    </ul>
+  </nav>
+</div>
+
+
+
+<h2>Before / after comparisons</h2>
 <div class="breakout flow flow-80 split-img">
   <div id="splide-skillGallery-tlou-showreel" class="splide" role="group" aria-label="Image gallery">
     <div class="splide__track">
