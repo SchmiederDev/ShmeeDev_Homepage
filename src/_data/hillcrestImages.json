@@ -1,6 +1,6 @@
 {
   "heroImage": {
-    "src": "src/pages/personal-projects/hillcrest-reconstruction/images/TLOU_2_Hillcrest_Sign.jpg",
+    "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_HeroImage.png",
     "alt": ""
   },
   "showreelPairs": [
@@ -11,16 +11,6 @@
       },
       {
         "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/1_2_Hillcrest_Gallery_Rec.jpg",
-        "alt": ""
-      }
-    ],
-    [
-      {
-        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/2_1_Hillcrest_Gallery_Orig.jpg",
-        "alt": ""
-      },
-      {
-        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/2_3_Hillcrest_Gallery_Rec.jpg",
         "alt": ""
       }
     ],
@@ -122,7 +112,8 @@
     },
     "layoutDefault": {
       "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_Layout/Hillcrest_Reconstructed_Layout_Default.png",
-      "alt": ""
+      "alt": "",
+      "lightbox": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_Layout/Hillcrest_Reconstructed_Layout_Default.png"
     },
     "layoutCritPath": {
       "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_Layout/Hillcrest_Reconstructed_Layout_CriticalPath.png",
