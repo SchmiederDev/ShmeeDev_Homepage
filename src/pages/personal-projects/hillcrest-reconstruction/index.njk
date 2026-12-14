@@ -4,10 +4,10 @@ title: TLOU 2 Hillcrest Reconstruction
 tags: personal
 permalink: "personal-projects/{{ title | slugify }}/"
 eleventyNavigation:
-key: personalproject
-title: {{ page.title }}
-parent: personal
-order: 1
+  key: personalproject
+  title: {{ page.title }}
+  parent: personal
+  order: 1
 ---
 
 <div class="hero full-width">
@@ -24,7 +24,7 @@ document.querySelectorAll('h2').forEach(h2 => console.log(`<li><a href="${h2.id}
 <div class="flow prose">
   <nav aria-labelledby="on-this-page">
     <ul>
-      <li><a href="before-after-comparisons">Before / after comparisons</a></li>
+      <li><a href="blockout-gallery">Blockout Gallery</a></li>
       <li><a href="about-the-project">About the Project</a></li>
       <li><a href="why-hillcrest">Why Hillcrest?</a></li>
       <li><a href="layout-and-characteristics-of-the-level">Layout and Characteristics of the Level</a></li>
@@ -38,7 +38,7 @@ document.querySelectorAll('h2').forEach(h2 => console.log(`<li><a href="${h2.id}
 
 
 
-<h2>Before / after comparisons</h2>
+<h2>Blockout Gallery</h2>
 <div class="breakout flow flow-80 split-img">
   <div id="splide-skillGallery-tlou-showreel" class="splide" role="group" aria-label="Image gallery">
     <div class="splide__track">
@@ -198,28 +198,6 @@ document.querySelectorAll('h2').forEach(h2 => console.log(`<li><a href="${h2.id}
       <li>A middle lane of house interiors which can be traversed stealthily and relatively safely</li>
     </ul>
 
-    <h3>Characteristics of the Outdoor Lanes</h3>
-    <ul>
-      <li>Have only a few fences, cars and trash bins to hide behind</li>
-      <li>
-        Serve the purpose of:
-        <ol>
-          <li>Indicating the path towards the level goal</li>
-          <li>Zig-zagging between the relatively safe house interiors</li>
-        </ol>
-      </li>
-      <li>
-        Much more dangerous to navigate; especially at the beginning of the level, when most enemies are still alive
-      </li>
-      <li>
-        The character can be spotted from behind and from above, because of:
-        <ul>
-          <li>Overlapping patrol paths</li>
-          <li>Enemies on roof tops and behind windows</li>
-          <li>Enemies observing the backyards from elevated vantage points.</li>
-        </ul>
-      </li>
-    </ul>
     <h3>Characteristics of the Middle Interior Lane</h3>
     <ul>
       <li>Numerous windows to hop into or out of the houses on the central, interior lane.</li>
@@ -234,12 +212,57 @@ document.querySelectorAll('h2').forEach(h2 => console.log(`<li><a href="${h2.id}
       <li> A large amount of loot items, especially for crafting new arrows</li>
     </ul>
   </div>
-</div>
+ </div>
 </div>
 
-
-<h2>Player Guidance, Critical Path and Alternatives</h2>
 <div class="two-column breakout">
+  <div class="two-column__one flow prose">
+    <h3>Characteristics of the Outdoor Lanes</h3>
+    <ul>
+      <li>Have only a few fences, cars and trash bins to hide behind</li>
+      <li>
+        Serve the purpose of:
+        <ol>
+          <li>Indicating the path towards the level goal</li>
+          <li>Zig-zagging between the relatively safe house interiors</li>
+        </ol>
+      </li>
+      <li>
+        Much more dangerous to navigate; especially at the beginning of the level, when most enemies are still alive
+      </li>
+      <li>
+        The backyard lane is teeming with enemies: There are 8 human enemies + 2 dogs.
+      </li>
+      <li>
+        This circumstance also keeps the player in the middle lane and provides an additional challenge to reach the level goal.
+      </li>
+      <li>
+        The character can be spotted from behind and from above, because of:
+        <ul>
+          <li>Overlapping patrol paths</li>
+          <li>Enemies on roof tops and behind windows</li>
+          <li>Enemies observing the backyards from elevated vantage points.</li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+  <div class="two-column__two flow">
+    <div class="lightbox">
+      <dialog class="lightbox-dialog">
+        <button class="lightbox-button-close" autofocus aria-label="Close modal">
+          {% include "icons/plain-cross.njk" %}
+        </button>
+        {% heroimage hillcrestImages.characteristics.enemyPositions.src, item.alt, "" %}
+      </dialog>
+      <button class="lightbox-button-show" aria-label="Show large image in modal">
+      {% image hillcrestImages.characteristics.enemyPositions.src, item.alt, "" %}
+      </button>
+    </div>
+  </div>
+</div>
+
+<h2>Player Guidance</h2>
+<div class="two-column two-column--swapped breakout">
   <div class="two-column__one flow prose">
     <p>
       Already upon entering the level the player can see a column of smoke rising from the direction of the level exit.
@@ -251,7 +274,7 @@ document.querySelectorAll('h2').forEach(h2 => console.log(`<li><a href="${h2.id}
       The column of smoke is a recurring element in several levels in The Last of Us 2.
     </p>
   </div>
-  <div class="two-column__two flow breakout">
+  <div class="two-column__two flow">
     <div id="splide-skillGallery-tlou-arrowparade" class="splide" role="group" aria-label="Image gallery">
       <div class="splide__track">
         <ul class="splide__list">
@@ -266,234 +289,287 @@ document.querySelectorAll('h2').forEach(h2 => console.log(`<li><a href="${h2.id}
   </div>
 </div>
 
-{% image hillcrestImages.characteristics.carString.src, item.alt, "" %}
-<p>
+<div class="two-column breakout">
+  <div class="two-column__one flow pros">
+    <p>
   The string of cars which can be seen at the beginning of the level invites players to follow the street lane.
 </p>
 <p>
   The bend at the end points players towards the backyard lane but only at the end of the street at one height with the
   level goal/ exit.
 </p>
-
-<div id="splide-skillGallery-tlou-charswindows" class="splide" role="group" aria-label="Image gallery">
-  <div class="splide__track">
-    <ul class="splide__list">
-      {% for item in hillcrestImages.characteristics.windows %}
-      <li class="splide__slide">
-        {% image item.src, item.alt, "gallery__img" %}
-      </li>
-      {% endfor %}
-    </ul>
+  </div>
+  <div class="two-column__two flow">
+    {% image hillcrestImages.characteristics.carString.src, item.alt, "" %}
   </div>
 </div>
-<p>
-  Multiple open windows, garage doors, framed by environment elements, lure the player into the house interiors = the
-  middle lane.
-</p>
-<p>
-  The level of detail put into the design of the interior and the many level elements supporting stealthy gameplay
-  suggest that traversing the level through the middle lane was the original design intent.
-</p>
 
-{% image hillcrestImages.characteristics.blockedOff.src, item.alt, "" %}
-<p>
+<div class="two-column two-column--swapped breakout">
+  <div class="two-column__one flow prose">
+     <p>
+      Multiple open windows and doors, framed by environment elements, lure the player into the house interiors = the
+      middle lane.
+    </p>
+  </div>
+  <div class="two-column__two flow">
+    <div id="splide-skillGallery-tlou-charswindows" class="splide" role="group" aria-label="Image gallery">
+      <div class="splide__track">
+        <ul class="splide__list">
+          {% for item in hillcrestImages.characteristics.windows %}
+          <li class="splide__slide">
+            {% image item.src, item.alt, "gallery__img" %}
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="two-column breakout">
+  <div class="two-column__one flow prose">
+    <p>
   Though there are houses on both sides of the street (as they wood in a realistic environment) two of them are blocked
   off pushing the player towards the middle lane.
-</p>
+  </p>
+  </div>
+  <div class="two-column__two flow">
+    {% image hillcrestImages.characteristics.blockedOff.src, item.alt, "" %}
+  </div>
+</div>
 
-{% image hillcrestImages.characteristics.enemyPositions.src, item.alt, "" %}
-<p>
-  The backyard lane is teeming with enemies: There are 8 human enemies + 2 dogs. Two more enemies can spawn here if the
-  enemies spot the player’s killings. This circumstance also keeps the player in the middle lane and provides an
-  additional challenge to reach the level goal.
-</p>
+<div class="two-column two-column--swapped breakout">
+  <div class="two-column__one flow prose">
+    <p>
+      Only a tiny opening through a broken garage gate at the very end of the level gives players a chance to cross the
+      backyard lane unspotted and without combat.
+    </p>
+    <p>
+      This opening is at one height with the cars on the other side pointing towards the level exit.
+    </p>
+  </div>
+  <div class="two-column__two flow">
 
-{% image hillcrestImages.characteristics.levelExit.src, item.alt, "" %}
-<p>
-  Only a tiny opening through a broken garage gate at the very end of the level gives players a chance to cross the
-  backyard lane unspotted and without combat.
-</p>
-<p>
-  This opening is at one height with the cars on the other side pointing towards the level exit.
-</p>
+    {% image hillcrestImages.characteristics.levelExit.src, item.alt, "" %}
+  </div>
+</div>
 
 <h2>Reconstruction Approach</h2>
 <div class="flow prose">
   <p>
-    I began with playing the level several times to get a feel for the layout of the level. I tried out different paths
+    I began with playing the level many times over to get a feel for the layout of the level. I tried out different paths
     through the level to make sure I didn’t miss important sections.
-  </p>
-
-  <div id="splide-skillGallery-tlou-reconstructionApproach1" class="splide" role="group" aria-label="Image gallery">
-    <div class="splide__track">
-      <ul class="splide__list">
-        {% for item in hillcrestImages.reconstructionApproach.approach1 %}
-        <li class="splide__slide">
-          {% image item.src, item.alt, "gallery__img" %}
-        </li>
-        {% endfor %}
-      </ul>
-    </div>
-  </div>
-  <p>
-    I made many, many screenshots and marked important lines of sight, guiding lines, landmarks, vistas/ points of
-    interest and elements of shape language with image editing software (photoshop and other).
-  </p>
-
-  <div id="splide-skillGallery-tlou-reconstructionApproach2" class="splide" role="group" aria-label="Image gallery">
-    <div class="splide__track">
-      <ul class="splide__list">
-        {% for item in hillcrestImages.reconstructionApproach.approach2 %}
-        <li class="splide__slide">
-          {% image item.src, item.alt, "gallery__img" %}
-        </li>
-        {% endfor %}
-      </ul>
-    </div>
-  </div>
-  <p>
-    I also took notes on enemy positions and routes. Finally, I documented the positioning of loot items and the reasons
-    why a specific item (like arrow ingredients) was placed in the way it was.
-  </p>
-  <p>
-    After I had taken out all enemies in the level I created a dedicated savegame which would allow me replay the level
-    many times over. This way I could look at the level from every angle and in every corner without needing to react to
-    enemy attacks.
   </p>
 </div>
 
-<h2>Metrics & Layout Reconstruction</h2>
-<div class="flow prose">
-  <p>
-    I began sketching the layout of the level to get a rough overview of the level from a top-down perspective.
-  </p>
-  <p>
-    After having made a rough sketch I got deeper into the metrics of the level for a thorough, precise reconstruction.
-  </p>
-  <p>
-    I researched and checked the size of Ellie’s character, estimated her shoulder width and determined an average step
-    length of 0.5-0.66 m to be able to transfer these metrics to the environment. Then I began to count.
-  </p>
+<div class="two-column breakout">
+  <div class="two-column__one flow prose">
+    <p>
+      I took noted down observations and made many, many screenshots. I marked important lines of sight, guiding lines, landmarks, vistas/ points of
+      interest and elements of shape language with image editing software (photoshop and other).
+    </p>
+  </div>
+  <div class="two-column__two flow">
+    <div id="splide-skillGallery-tlou-reconstructionApproach1" class="splide" role="group" aria-label="Image gallery">
+      <div class="splide__track">
+        <ul class="splide__list">
+          {% for item in hillcrestImages.reconstructionApproach.approach1 %}
+          <li class="splide__slide">
+            {% image item.src, item.alt, "gallery__img" %}
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
 
-  {% image hillcrestImages.reconstruction.metrics.characterSize.src, item.alt, "" %}
-  <p>
-    I determined the estimated length of each wall, fence, piece of furniture and all kinds of props, and measured the
-    distance between trees and cars. I noted down these measurements on a number of sketches of individual parts of the
-    level.
-  </p>
-  <p>
-    Finally, I summarized the results of my survey in an overall layout-map made with photoshop (which can be seen
-    above).
-  </p>
-  <p>
-    When I had made hundreds of screenshots and measured the entire level I began to work on the blockout.
-  </p>
+<div class="two-column two-column--swapped breakout">
+  <div class="two-column__one flow prose">
+    <p>
+      I also took notes on enemy positions and routes. Finally, I documented the positioning of loot items and the reasons
+      why a specific item (like arrow ingredients) was placed in the way it was.
+    </p>
+  </div>
+  <div class="two-column__two flow">
+    <div id="splide-skillGallery-tlou-reconstructionApproach2" class="splide" role="group" aria-label="Image gallery">
+      <div class="splide__track">
+        <ul class="splide__list">
+          {% for item in hillcrestImages.reconstructionApproach.approach2 %}
+          <li class="splide__slide">
+            {% image item.src, item.alt, "gallery__img" %}
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<h2>Metrics & Layout Reconstruction</h2>
+<div class="two-column breakout">
+  <div class="two-column__one flow prose">
+    <p>
+      I began sketching the layout of the level to get a rough overview of the level from a top-down perspective.
+      After having made a rough sketch I got deeper into the metrics of the level for a thorough, precise reconstruction.
+    </p>
+    <p>
+      I researched and checked the size of Ellie’s character, estimated her shoulder width and determined an average step
+      length of 0.5-0.66 m to be able to transfer these metrics to the environment. Then I began to count.
+    </p>
+  </div>
+  <div class="two-column__two flow">
+      {% image hillcrestImages.reconstruction.metrics.characterSize.src, item.alt, "" %}
+  </div>
+</div>
+
+<div class="two-column two-column--swapped breakout">
+    <div class="two-column__one flow prose">
+      <p>
+        I determined the estimated length of each wall, fence, piece of furniture and all kinds of props, and measured the
+        distance between trees and cars. I noted down these measurements on a number of sketches of individual parts of the
+        level.
+      </p>
+      <p>
+        Finally, I summarized the results of my survey in an overall layout-map made with photoshop (which can be seen
+        above).
+      </p>
+      <p>
+        When I had made hundreds of screenshots and measured the entire level I began to work on the blockout.
+      </p>
+    </div>
+    <div class="two-column__two flow">
+      {% image hillcrestImages.reconstruction.metrics.sketch.src, item.alt, "" %}
+    </div>
 </div>
 
 <h2>Reconstructing the Level in Unreal</h2>
 <div class="flow prose">
   <h3>Modular Pieces</h3>
-  {% image hillcrestImages.reconstruction.metrics.metrics.src, item.alt, "" %}
-  <p>
-    Before actually rebuilding the level I used the metrics I had collected to create a number of modular pieces I could
-    reuse over and over again.
-  </p>
-  {% image hillcrestImages.reconstruction.metrics.modular.src, item.alt, "" %}
-  <p>
-    With the help of Unreal’s Cube Grid Tool I created a set of walls, windows, doors, fences, a car model, a tree etc.
-    in accordance with the size of the original pieces in the Last of Us II.
-  </p>
-  <p>
-    The modular set did not only make my life easier during the actual blockout phase, it also helped me better
-    understand the process the original level designers went through and why specific parts of the level looked the way
-    they did.
-  </p>
+</div>
+
+<div class="two-column breakout">
+  <div class="two-column__one flow prose">
+    <p>
+      Before actually rebuilding the level I used the metrics I had collected to create a number of modular pieces I could
+      reuse over and over again. With the help of Unreal’s Cube Grid Tool I created a set of walls, windows, doors, fences, a car model, a tree etc.
+      in accordance with the size of the original pieces in the Last of Us II.
+    </p>
+  </div>
+  <div class="two-column__two flow">
+    {% image hillcrestImages.reconstruction.metrics.modular.src, item.alt, "" %}
+  </div>
+</div>
+
+<div class="two-column two-column--swapped breakout">
+  <div class="two-column__one flow prose">
+    <p>
+      The modular set did not only make my life easier during the actual blockout phase, it also helped me better
+      understand the process the original level designers went through and why specific parts of the level looked the way
+      they did.
+    </p>
+  </div>
+  <div class="two-column__two flow">
+    {% image hillcrestImages.reconstruction.metrics.metrics.src, item.alt, "" %}
+  </div>
 </div>
 
 <h2>Blockout Process</h2>
-<div class="flow prose">
-  <div id="splide-skillGallery-tlou-reconstruction-blockout1" class="splide" role="group" aria-label="Image gallery">
-    <div class="splide__track">
-      <ul class="splide__list">
-        {% for item in hillcrestImages.reconstruction.blockout.gallery1 %}
-        <li class="splide__slide">
-          {% image item.src, item.alt, "gallery__img" %}
-        </li>
-        {% endfor %}
-      </ul>
+<div class="two-column breakout">
+  <div class="two-column__one flow prose">
+    <p>
+      I started, well, with the start, meaning first I created the house and the yard from which the player enters the
+      level. This gave me an anchor point for the other parts and sections of the level.
+    </p>
+    <p>
+      In addition, I placed some cubes demarcating the boundaries of the level so I had the extent of the space in front
+      of me while working on individual sections.
+    </p>
+    <p>
+      I continued with blocking out the individual houses which were roughly placed at their final position.
+    </p>
+    <p>
+      I left the street and backyard lane for later since I wanted to get the relationship between the large structures
+      correct first and then fill in the gaps.
+    </p>
+  </div>
+  <div class="two-column__two flow">
+    <div id="splide-skillGallery-tlou-reconstruction-blockout1" class="splide" role="group" aria-label="Image gallery">
+      <div class="splide__track">
+        <ul class="splide__list">
+          {% for item in hillcrestImages.reconstruction.blockout.gallery1 %}
+          <li class="splide__slide">
+            {% image item.src, item.alt, "gallery__img" %}
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
     </div>
   </div>
-  <p>
-    I started, well, with the start, meaning first I created the house and the yard from which the player enters the
-    level. This gave me an anchor point for the other parts and sections of the level.
-  </p>
-  <p>
-    In addition, I placed some cubes demarcating the boundaries of the level so I had the extent of the space in front
-    of me while working on individual sections.
-  </p>
-  <p>
-    I continued with blocking out the individual houses which were roughly placed at their final position.
-  </p>
-  <p>
-    I left the street and backyard lane for later since I wanted to get the relationship between the large structures
-    correct first and then fill in the gaps.
-  </p>
+</div>
 
-  <div id="splide-skillGallery-tlou-reconstruction-blockout2" class="splide" role="group" aria-label="Image gallery">
-    <div class="splide__track">
-      <ul class="splide__list">
-        {% for pair in hillcrestImages.reconstruction.blockout.gallery2Pairs %}
-        <li class="splide__slide">
-          <div class="split-img-pair">
-            {% for item in pair %}
-            {% if loop.last %}
-            <div class="split-img-after">
-              {% image item.src, item.alt, "split-img" %}
-            </div>
-            {% else %}
-            <div class="split-img-before">
-              {% image item.src, item.alt, "split-img" %}
-            </div>
-            {% endif %}
+<div class="two-column two-column--swapped breakout">
+  <div class="two-column__one flow prose">
+    <p>
+      When I had the structure of the level ready I made a final pass on height levels based on reference points to ensure
+      the elevation-levels between sections and structures were correct.
+    </p>
+  </div>
+  <div class="two-column__two flow">
+      <div id="splide-skillGallery-tlou-reconstruction-blockout2" class="splide" role="group" aria-label="Image gallery">
+        <div class="splide__track">
+          <ul class="splide__list">
+            {% for pair in hillcrestImages.reconstruction.blockout.gallery2Pairs %}
+            <li class="splide__slide">
+              <div class="split-img-pair">
+                {% for item in pair %}
+                {% if loop.last %}
+                <div class="split-img-after">
+                  {% image item.src, item.alt, "split-img" %}
+                </div>
+                {% else %}
+                <div class="split-img-before">
+                  {% image item.src, item.alt, "split-img" %}
+                </div>
+                {% endif %}
+                {% endfor %}
+                <div class="split-knob">
+                  <div class="split-knob-rail"></div>
+                  <button class="split-knob-handle" role="slider" aria-valuemin="0" aria-valuenow="30" aria-valuemax="100">
+                    <div class="visuallyhidden">Drag to reveal other image</div>
+                  </button>
+                </div>
+              </div>
+            </li>
             {% endfor %}
-            <div class="split-knob">
-              <div class="split-knob-rail"></div>
-              <button class="split-knob-handle" role="slider" aria-valuemin="0" aria-valuenow="30" aria-valuemax="100">
-                <div class="visuallyhidden">Drag to reveal other image</div>
-              </button>
-            </div>
-          </div>
-        </li>
-        {% endfor %}
-      </ul>
+          </ul>
+        </div>
     </div>
   </div>
-  <p>
-    When I had the structure of the level ready I made a final pass on height levels based on reference points to ensure
-    the elevation-levels between sections and structures were correct.
-  </p>
+</div>
 
-  <div id="splide-skillGallery-tlou-reconstruction-blockout3" class="splide" role="group" aria-label="Image gallery">
-    <div class="splide__track">
-      <ul class="splide__list">
-        {% for item in hillcrestImages.reconstruction.blockout.gallery3 %}
-        <li class="splide__slide">
-          {% image item.src, item.alt, "gallery__img" %}
-        </li>
-        {% endfor %}
-      </ul>
-    </div>
+<div class="two-column breakout">
+  <div class="two-column__one flow prose">
+    <p>
+      Towards the end of the blockout phase I painted low and high grass into the outdoor landscape since they are
+      relevant gameplay elements in the Last of Us II.
+    </p>
   </div>
-  <p>
-    Towards the end of the blockout phase I painted low and high grass into the outdoor landscape since they are
-    relevant gameplay elements in the Last of Us II.
-  </p>
+  <div class="two-column__two flow">
+    {% image hillcrestImages.reconstruction.blockout.foliage.src, item.alt, "" %}
+  </div>
+</div>
 
-  {% image hillcrestImages.reconstruction.blockout.complete.src, item.alt, "" %}
-  <p>
-    Finally, I adjusted the global lighting and placed some foliage outside of the level to make the level look nicer
-    but also to catch the mood of the Hillcrest level.
-  </p>
+<div class="two-column two-column--swapped breakout">
+  <div class="two-column__one flow prose">
+     <p>
+      Finally, I adjusted the global lighting and placed some foliage outside of the level to make the level look nicer
+      but also to catch the mood of the Hillcrest level.
+    </p>
+  </div>
+  <div class="two-column__two flow">
+    {% image hillcrestImages.reconstruction.blockout.complete.src, item.alt, "" %}
+  </div>
 </div>
 
 <script>

@@ -165,11 +165,11 @@
     },
     "windows": [
       {
-        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_CritPath/3_Hillcrest_CritPath_Windows_1.jpg",
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_CritPath/2_Hillcrest_CritPath_Windows_2.jpg",
         "alt": ""
       },
       {
-        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_CritPath/2_Hillcrest_CritPath_Windows_2.jpg",
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_CritPath/3_Hillcrest_CritPath_Windows_1.jpg",
         "alt": ""
       }
     ],
@@ -226,6 +226,10 @@
         "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_PrepWork/1_Hillcrest_Metrics_CharcterSize.jpg",
         "alt": ""
       },
+      "sketch": {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_PrepWork/0_Hillcrest_Metrics_YellowHouse_UpperFloor.jpg",
+        "alt": ""
+      },
       "metrics": {
         "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_PrepWork/2_Hillcrest_Metrics_Metrics.jpg",
         "alt": ""
@@ -272,6 +276,10 @@
         {
           "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_BlockoutProcess/9_BlockOut_Complete_Trees.jpg",
           "alt": ""
+        },        
+        {
+          "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_BlockoutProcess/12_BlockOut_Complete_Foliage.jpg",
+          "alt": ""
         }
       ],
       "gallery2Pairs": [
@@ -286,18 +294,12 @@
           }
         ]
       ],
-      "gallery3": [
-        {
+      "foliage": {
           "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_BlockoutProcess/10_BlockOut_Complete_TallGrass_1.jpg",
           "alt": ""
         },
-        {
-          "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_BlockoutProcess/11_BlockOut_Complete_TallGrass_2.jpg",
-          "alt": ""
-        }
-      ],
       "complete": {
-          "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_BlockoutProcess/12_BlockOut_Complete_Foliage.jpg",
+          "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_BlockoutProcess/11_BlockOut_Complete_TallGrass_2.jpg",
           "alt": ""
       }
     }
