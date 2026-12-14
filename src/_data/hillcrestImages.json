@@ -1,0 +1,314 @@
+{
+  "heroImage": {
+    "src": "src/pages/personal-projects/hillcrest-reconstruction/images/TLOU_2_Hillcrest_Sign.jpg",
+    "alt": ""
+  },
+  "showreelPairs": [
+    [
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/1_1_Hillcrest_Gallery_Orig.jpg",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/1_2_Hillcrest_Gallery_Rec.jpg",
+        "alt": ""
+      }
+    ],
+    [
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/2_1_Hillcrest_Gallery_Orig.jpg",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/2_3_Hillcrest_Gallery_Rec.jpg",
+        "alt": ""
+      }
+    ],
+    [
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/3_1_Hillcrest_Gallery_Orig.jpg",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/3_2_Hillcrest_Gallery_Rec.jpg",
+        "alt": ""
+      }
+    ],
+    [
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/4_1_Hillcrest_Gallery_Orig.jpg",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/4_2_Hillcrest_Gallery_Rec.jpg",
+        "alt": ""
+      }
+    ],
+    [
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/5_1_Hillcrest_Gallery_Orig.jpg",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/5_2_Hillcrest_Gallery_Rec.jpg",
+        "alt": ""
+      }
+    ],
+    [
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/6_1_Hillcrest_Gallery_Orig.jpg",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/6_2_Hillcrest_Gallery_Rec.jpg",
+        "alt": ""
+      }
+    ],
+    [
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/7_1_Hillcrest_Gallery_Orig.jpg",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/7_2_Hillcrest_Gallery_Rec.jpg",
+        "alt": ""
+      }
+    ],
+    [
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/8_1_Hillcrest_Gallery_Orig.jpg",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/8_2_Hillcrest_Gallery_Rec.jpg",
+        "alt": ""
+      }
+    ],
+    [
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/9_1_Hillcrest_Gallery_Orig.jpg",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/9_2_Hillcrest_Gallery_Rec.jpg",
+        "alt": ""
+      }
+    ],
+    [
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/10_1_Hillcrest_Gallery_Orig.jpg",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/10_2_Hillcrest_Gallery_Rec.jpg",
+        "alt": ""
+      }
+    ],
+    [
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/11_1_Hillcrest_Gallery_Orig.jpg",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ShowReel-1200/11_1_Hillcrest_Gallery_Rec.jpg",
+        "alt": ""
+      }
+    ]
+  ],
+  "why": {
+    "sign": {
+      "src": "src/pages/personal-projects/hillcrest-reconstruction/images/TLOU_2_Hillcrest_Sign.jpg",
+      "alt": ""
+    },
+    "layoutDefault": {
+      "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_Layout/Hillcrest_Reconstructed_Layout_Default.png",
+      "alt": ""
+    },
+    "layoutCritPath": {
+      "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_Layout/Hillcrest_Reconstructed_Layout_CriticalPath.png",
+      "alt": ""
+    }
+  },
+  "characteristics": {
+    "lanes": {
+      "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_Layout/Hillcrest_Reconstructed_Layout_Lanes.png",
+      "alt": ""
+    },
+    "arrowParade": [
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ArrowParade/ArrowPoint_01_GuidingLines.jpg",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ArrowParade/ArrowPoint_01.jpg",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ArrowParade/ArrowPoint_02.jpg",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ArrowParade/ArrowPoint_03.jpg",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ArrowParade/ArrowPoint_04.jpg",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ArrowParade/ArrowPoint_05.jpg",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ArrowParade/ArrowPoint_06.jpg",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_ArrowParade/ArrowPoint_07.jpg",
+        "alt": ""
+      }
+    ],
+    "carString": {
+      "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_CritPath/1_Hillcrest_CritPath_CarString.jpg",
+      "alt": ""
+    },
+    "windows": [
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_CritPath/3_Hillcrest_CritPath_Windows_1.jpg",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_CritPath/2_Hillcrest_CritPath_Windows_2.jpg",
+        "alt": ""
+      }
+    ],
+    "blockedOff": {
+      "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_CritPath/4_Hillcrest_CritPath_BlockedOff.jpg",
+      "alt": ""
+    },
+    "enemyPositions": {
+      "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_Layout/Hillcrest_Reconstructed_Layout_EnemyPositions.png",
+      "alt": ""
+    },
+    "levelExit": {
+      "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_CritPath/5_Hillcrest_CritPath_LevelExit.jpg",
+      "alt": ""
+    }
+  },
+  "reconstructionApproach": {
+    "approach1": [
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_Approach/1_Hillcrest_Approach_Mainlane.jpg",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_Approach/2_Hillcrest_Approach_NegativeSpace.jpg",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_Approach/3_Hillcrest_Approach_SightLine_Orig.jpg",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_Approach/4_Hillcrest_Approach_SightLine_Rec.jpg",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_Approach/5_Hillcrest_Approach_SightLine_Orig.jpg",
+        "alt": ""
+      }
+    ],
+    "approach2": [
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_Approach/6_Hillcrest_Approach_Enemy_1.jpg",
+        "alt": ""
+      },
+      {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_Approach/7_Hillcrest_Approach_Enemy_2.jpg",
+        "alt": ""
+      }
+    ]
+  },
+  "reconstruction": {
+    "metrics": {
+      "characterSize": {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_PrepWork/1_Hillcrest_Metrics_CharcterSize.jpg",
+        "alt": ""
+      },
+      "metrics": {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_PrepWork/2_Hillcrest_Metrics_Metrics.jpg",
+        "alt": ""
+      },
+      "modular": {
+        "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_PrepWork/3_Hillcrest_Metrics_Modular.jpg",
+        "alt": ""
+      }
+    },
+    "blockout": {
+      "gallery1": [
+        {
+          "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_BlockoutProcess/1_BlockOut_Start.jpg",
+          "alt": ""
+        },
+        {
+          "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_BlockoutProcess/2_BlockOut_GreenHouse_Outdoor.jpg",
+          "alt": ""
+        },
+        {
+          "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_BlockoutProcess/3_BlockOut_GreenHouse_Outdoor.jpg",
+          "alt": ""
+        },
+        {
+          "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_BlockoutProcess/4_BlockOut_YellowHouse_Outdoor.jpg",
+          "alt": ""
+        },
+        {
+          "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_BlockoutProcess/5_BlockOut_GreenHouse_Outdoor.jpg",
+          "alt": ""
+        },
+        {
+          "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_BlockoutProcess/6_BlockOut_BBQ_House_HeightLevel.jpg",
+          "alt": ""
+        },
+        {
+          "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_BlockoutProcess/7_BlockOut_BBQ_House_Perspective.jpg",
+          "alt": ""
+        },
+        {
+          "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_BlockoutProcess/8_BlockOut_Complete_Structure.jpg",
+          "alt": ""
+        },
+        {
+          "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_BlockoutProcess/9_BlockOut_Complete_Trees.jpg",
+          "alt": ""
+        }
+      ],
+      "gallery2Pairs": [
+        [
+          {
+            "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_BlockoutProcess/6_Hillcrest_Metrics_HeightLevels_Orig.jpg",
+            "alt": ""
+          },
+          {
+            "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_BlockoutProcess/7_Hillcrest_Metrics_HeightLevels_Rec.jpg",
+            "alt": ""
+          }
+        ]
+      ],
+      "gallery3": [
+        {
+          "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_BlockoutProcess/10_BlockOut_Complete_TallGrass_1.jpg",
+          "alt": ""
+        },
+        {
+          "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_BlockoutProcess/11_BlockOut_Complete_TallGrass_2.jpg",
+          "alt": ""
+        }
+      ],
+      "complete": {
+          "src": "src/pages/personal-projects/hillcrest-reconstruction/images/Hillcrest_BlockoutProcess/12_BlockOut_Complete_Foliage.jpg",
+          "alt": ""
+      }
+    }
+  }
+}

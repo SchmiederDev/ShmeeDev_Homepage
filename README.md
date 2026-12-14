@@ -89,7 +89,6 @@ Example:
 ---
 layout: base
 title: Shiny new page
-homepageorder: 3
 ---
 ```
 
