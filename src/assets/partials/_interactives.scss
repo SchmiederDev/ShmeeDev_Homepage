@@ -20,8 +20,8 @@
   display: inline-block;
   margin-top: 1rem;
   padding: 4px 12px;
-  border: 2px solid var(--color-pink-dark);
-  color: var(--color-pink-dark);
+  border: 2px solid var(--color-accent);
+  color: var(--color-accent);
   text-decoration: none;
   font-weight: 600;
   font-size: 1.15em;
@@ -29,6 +29,6 @@
 
 .button:hover,
 .button:focus-visible {
-  outline: 2px solid var(--color-pink-dark);
+  outline: 2px solid var(--color-accent);
   outline-offset: 2px;
 }

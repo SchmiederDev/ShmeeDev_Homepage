@@ -18,18 +18,21 @@
   --spacing--section-120: #{clamped(80px, 120px)};
 
   // colors
-  --color-white: #fff;
+  --color-white: #fefbfc;
   --color-black: #000;
   --color-gray: #171717;
   // --color-gray: #323232;
   --color-pink: #ff0055;
   --color-pink-dark: #b3003b;
   --color-pink-light: #ff4d88;
+  // Split Complementary light blue: #00d5ff
+  --color-blue-dark: #001014;
+  // Split Complementary lime green: #00ff2b
   // color tokens
   --color-accent: var(--color-pink);
   --color-link: var(--color-accent);
   --color-copy-text: var(--color-white);
-  --color-copy-bg: var(--color-gray);
+  --color-copy-bg: var(--color-blue-dark);
   // spacing
   --flow-space: 1em;
 }
